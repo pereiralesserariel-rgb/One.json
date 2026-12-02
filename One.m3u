@@ -1226,3 +1226,6 @@ http://45.233.58.149:9981/stream/channelid/691623751?profile=pass
 #EXTINF:-1 tvg-chno="" tvg-id="Sbt" tvg-name="Sbt" tvg-logo="https://solparaguay.qvixprimary.com/assets/resources/img/channels/sbt_e6219203821b4280bc16716488b78be2.png" group-title="BRASIL",Sbt
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="" tvg-id="BAND" tvg-name="BAND" tvg-logo="https://solparaguay.qvixprimary.com/assets/resources/img/channels/band-sp_164506c8561547d49b9557724f86bab0.png" group-title="BRASIL",BAND
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
+

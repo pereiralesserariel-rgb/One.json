@@ -1223,3 +1223,6 @@ https://edge-live19-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #EXTINF:-1 tvg-chno="" tvg-id="Red.Globo" tvg-name="Red Globo" tvg-logo="https://solparaguay.qvixprimary.com/assets/resources/img/channels/globo-rbs_bd1a0b1006da4081bef6189e60a76c36.png" group-title="BRASIL",Red Globo
 http://45.233.58.149:9981/stream/channelid/691623751?profile=pass
 
+#EXTINF:-1 tvg-chno="" tvg-id="Sbt" tvg-name="Sbt" tvg-logo="https://solparaguay.qvixprimary.com/assets/resources/img/channels/sbt_e6219203821b4280bc16716488b78be2.png" group-title="BRASIL",Sbt
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+

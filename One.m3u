@@ -1238,3 +1238,9 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_key={"5d75d58fac3ba91e20a024b268ac964f":"d07dd2d8456e3b59acf9ae00379b8bfa"}
 https://099ed2f3014c41e78f3c7bc29b21bc11.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1062/1062_DIRECTV_SPORTS_URU_DASH/manifest.mpd
 
+#EXTINF:-1 tvg-chno="" tvg-id="Dsports.Colombia" tvg-name="Dsports Colombia" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/h_ayIf0LJB_9rnaU8Tl9wA?tags=CH_LOGO" group-title="DEPORTES FLOW TV",Dsports Colombia
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"4f4c3a9912ea752e88f4497864a1bc8b":"278128004fe8c6ffb2cd2a0c154a241a"}
+https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd
+

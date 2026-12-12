@@ -1434,3 +1434,12 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl6
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.
+#EXTINF:-1 tvg-chno="" tvg-id="Prueba" tvg-name="Prueba" tvg-logo="" group-title="General",Prueba
+#EXTVLCOPT:http-referrer=http://portal.app.flow.com.py
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=http://portal.app.flow.com.py
+#KODIPROP:http-user-agent=Mozilla
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"5ee7842b3cf24d1dba088365fa5d0543":"69cec006409823c06fbf2866a231b4f7"}
+https://flow-cdn-gcp.app.flow.com.ar/live/c6eds/Canal_de_la_ciudad/SA_Live_dash_enc_wl/Canal_de_la_ciudad.mpd
+

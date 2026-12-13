@@ -63,13 +63,13 @@ https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #KODIPROP:inputstream.adaptive.license_key={"3ca6efbbe0202efe4bba7ca50433537a":"4c896a4ac1c9d89d38e7b68b21a40837"}
 https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MzMxNzE3Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTU1IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiZmI5MjVmYTEzZmM4MTdlNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNDQiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.e4KxrVwDN9LX8nI-dngtrYw11Gb69-dYi4Bda6YgBORcfyrO7XCt9mB3DpJIEthWXp3Pwy7-XhRxEIac8WAlXw==/live/c7eds/A24_PY/SA_Live_dash_enc/A24_PY.mpd
 
-#EXTINF:-1 tvg-chno="1" tvg-id="Evento.1" tvg-name="Evento 1" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="EVENTOS PARAGUAY",Evento 1
+#EXTINF:-1 tvg-chno="1" tvg-id="Evento.1" tvg-name="Evento 1" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="⚽ EVENTOS PARAGUAY",Evento 1
 https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Evento.2" tvg-name="Evento 2" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="EVENTOS PARAGUAY",Evento 2
+#EXTINF:-1 tvg-chno="2" tvg-id="Evento.2" tvg-name="Evento 2" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="⚽ EVENTOS PARAGUAY",Evento 2
 https://183.giatvcdn.com/ssh101/giatv-moviepro/moviepro/chunks.m3u8
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Evento.3" tvg-name="Evento 3" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="EVENTOS PARAGUAY",Evento 3
+#EXTINF:-1 tvg-chno="3" tvg-id="Evento.3" tvg-name="Evento 3" tvg-logo="https://play-lh.googleusercontent.com/kJzdzpsxJCkLswIZrC09fWZaen5cnGueDt4rtI5qbg-dcudz0-bd5s_TerqhGvmeKvg" group-title="⚽ EVENTOS PARAGUAY",Evento 3
 https://183.giatvcdn.com/giatv/giatv-mytvgoti/mytvgoti/chunks.m3u8
 
 

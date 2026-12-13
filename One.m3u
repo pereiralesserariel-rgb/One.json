@@ -1440,8 +1440,3 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl6
 http://enlace.com/adulto1
 #EXTINF:-1 group-title="🔞 ADULTOS",Canal Adulto 2
 http://enlace.com/adulto2
-#EXTINF:-1 group-title="TV GENERAL",Canal Normal
-http://enlace.com/canalnormal
-#EXTINF:-1 tvg-chno="" tvg-id="Claro" tvg-name="Claro" tvg-logo="" group-title="General",Claro
-https://pylocaltstvhls.lcdn.clarotv.com.py/Content/HLS_HLS_FK/Live/Channel(Telefe)/index.m3u8
-

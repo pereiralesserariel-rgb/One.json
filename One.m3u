@@ -1442,9 +1442,3 @@ http://enlace.com/adulto1
 http://enlace.com/adulto2
 #EXTINF:-1 group-title="TV GENERAL",Canal Normal
 http://enlace.com/canalnormal
-#EXTINF:-1 tvg-chno="" tvg-id="Claro.prueba" tvg-name="Claro prueba" tvg-logo="" group-title="General",Claro prueba
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"1b645185cd62d881fa91fd92170690ea":"e5f759e256c768c6349deb9cc446cabe"}
-https://pylocallivechanneldash.lcdn.clarotv.com.py/Content/DASH_DASH_FK/Live/channel(ESPN3)/manifest.mpd
-

@@ -1436,7 +1436,9 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl6
 #KODIPROP:inputstream.adaptive.
 
 #EXTM3U
-#EXTINF:-1 parent-code="1234",Canal Adulto 1
+#EXTINF:-1 is-adult="1",Canal Adulto 1
 http://enlace-del-canal.com/stream1.ts
+#EXTINF:-1 is-adult="1",Canal Adulto 2
+http://enlace-del-canal.com/stream2.ts
 #EXTINF:-1,Canal Normal
 http://enlace-del-canal.com/stream2.ts

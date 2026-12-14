@@ -1437,10 +1437,10 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl6
 #KODIPROP:inputstream.adaptive.
 
 
-#EXTINF:-1 group-title="🔞 ADULTOS",Canal Adulto 1
-http://enlace.com/adulto1
-#EXTINF:-1 group-title="🔞 ADULTOS",Canal Adulto 2
-http://enlace.com/adulto2
+#EXTINF:-1 group-title="🔞 ADULTOS",
+
+#EXTINF:-1 group-title="🔞 ADULTOS",
+
 
 #EXTM3U
 #EXT-X-VERSION:3

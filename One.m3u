@@ -1,7 +1,6 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXTINF:-1 tvg-chno="" tvg-id="Popu" tvg-name="Popu" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/1EeXJWR282kYddP5ibYPjw?tags=CH_LOGO" group-title="General",📞 0991953081
-Popu
+#EXTINF:-1 tvg-chno="" tvg-id="Popu" tvg-name="Popu" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/1EeXJWR282kYddP5ibYPjw?tags=CH_LOGO" group-title="General",Popu
 #EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
 #KODIPROP:inputstream.adaptive.stream_headers=Origin=https://portal.app.flow.com.py/
 #KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36

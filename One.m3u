@@ -1470,3 +1470,10 @@ http://cdn.sensa.com.ar/live/eds/ESPN/live_cld/ESPN.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Origin=https://player.sensa.com.ar/
 http://cirion.ascdn.broadpeak.io/live/eds/ESPN/live_cld/ESPN-audio_147328_spa=143200-video=5210800.m3u8
 
+#EXTINF:-1 tvg-chno="" tvg-id="Prueba" tvg-name="Prueba" tvg-logo="" group-title="🔴 CANALES SENSA",Prueba
+#EXTVLCOPT:http-referrer=https://player.sensa.com.ar/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"ed936cd5cb59eeee83addafb446662a4":"dd4b7aeb2bc000468883296e7ae4a09b"}
+https://cdn.sensa.com.ar/live/eds/A24/live_dash_cld/A24.mpd?
+

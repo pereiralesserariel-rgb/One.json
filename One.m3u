@@ -1440,3 +1440,14 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl6
 http://enlace.com/adulto1
 #EXTINF:-1 group-title="🔞 ADULTOS",Canal Adulto 2
 http://enlace.com/adulto2
+
+#EXTM3U
+#EXT-X-VERSION:3
+#EXTINF:-1 tvg-chno="" tvg-id="Popu" tvg-name="Popu" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/1EeXJWR282kYddP5ibYPjw?tags=CH_LOGO" group-title="👊 ARSENIO AYALA SERÁ ELIMINADO DE LA LISTA DE USUARIOS OTT",Popu
+#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://portal.app.flow.com.py/
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"ff2c94143de42e334c7ee3e081224ee4":"558c45cc6a1c9aa0b3ea99895196c6e4"}
+https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MzMxNzE3Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTU1IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiZmI5MjVmYTEzZmM4MTdlNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNDQiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.e4KxrVwDN9LX8nI-dngtrYw11Gb69-dYi4Bda6YgBORcfyrO7XCt9mB3DpJIEthWXp3Pwy7-XhRxEIac8WAlXw==/live/c7eds/Universo/SA_Live_dash_enc/Universo.mpd

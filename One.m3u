@@ -1468,5 +1468,5 @@ http://cdn.sensa.com.ar/live/eds/ESPN/live_cld/ESPN.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="Espn2" tvg-name="Espn2" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/6ujI2dFhkwCxWJhbEOCqmg?tags=CH_LOGO" group-title="🔴 CANALES SENSA",Espn2
 #EXTVLCOPT:http-referrer=https://player.sensa.com.ar/
 #KODIPROP:inputstream.adaptive.stream_headers=Origin=https://player.sensa.com.ar/
-http://cdn.sensa.com.ar/live/eds/ESPN/live_cld/ESPN.m3u8
+http://cirion.ascdn.broadpeak.io/live/eds/ESPN/live_cld/ESPN-audio_147328_spa=143200-video=5210800.m3u8
 

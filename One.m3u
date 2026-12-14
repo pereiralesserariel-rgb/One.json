@@ -211,7 +211,8 @@ https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #EXTINF:-1 tvg-chno="" tvg-id="Central.Tv" tvg-name="Central Tv" tvg-logo="https://i.ibb.co/9H7qhBQN/images-80.png" group-title="🇵🇾 PARAGUAY",Central Tv
 https://amogonetworx-grjngo-2-eu.plex.wurl.tv/1200.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/9sXshEmcpvJ44Nc46ODaBw?tags=CH_LOGO" group-title="General",Nanduti
+#EXTINF:-1 tvg-chno="" tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/9sXshEmcpvJ44Nc46ODaBw?tags=CH_LOGO" group-title="G
+🇵🇾 PARAGUAY",Nanduti
 #EXTVLCOPT:http-referrer=https://portal.app.flow.com.py
 #KODIPROP:inputstream.adaptive.stream_headers=Origin=https://portal.app.flow.com.py
 #KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36

@@ -1167,7 +1167,7 @@ https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/dsa3hwuhd1/out/v1/63
 #KODIPROP:inputstream.adaptive.license_key={"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 
-#EXTINF:-1 tvg-chno="" tvg-id="HBO" tvg-name="HBO" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/TJh_IEuyklH84rLjEZRD2Q?tags=CH_LOGO" group-title="CANALES FLOW CINE",HBO
+#EXTINF:-1 tvg-chno="" tvg-id="HBO" tvg-name="HBO" tvg-logo="https://staticm11.app.flow.com.ar/images/content/200/140/TJh_IEuyklH84rLjEZRD2Q?tags=CH_LOGO" group-title="🎬 CANALES FLOW CINE",HBO
 #EXTVLCOPT:http-referrer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=Origin=https://portal.app.flow.com.ar
 #KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36

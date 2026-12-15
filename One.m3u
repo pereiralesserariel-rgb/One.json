@@ -1483,3 +1483,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_key={"c0ea1d3cec5fb73c67b07463bf490c40":"b53f056deb062277d1b201a6086e98f6"}
 https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NTExMzg0Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTc0IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiZjQzMjlkZTRmMDBjZTZhMiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0NCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.2SfASw7a1L4BhFtpmIzk1GIV6kXVq4qIYrYgSXNyzDeuA4uQWzncVymFlfRnH7jRwgpwwlnG7Fpn0z0jmaXnaQ==/live/c7eds/SonyHD/SA_Live_dash_enc/SonyHD.mpd
 
+#EXTINF:-1 tvg-chno="" tvg-id="Claro" tvg-name="Claro" tvg-logo="" group-title="General",Claro
+#EXTVLCOPT:http-referrer=1b645185cd62d881fa91fd92170690ea
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=e5f759e256c768c6349deb9cc446cabe
+https://pylocallivechanneldash.lcdn.clarotv.com.py/Content/DASH_DASH_FK/Live/channel(ESPN3)/manifest.mpd
+

@@ -1483,3 +1483,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_key={"c0ea1d3cec5fb73c67b07463bf490c40":"b53f056deb062277d1b201a6086e98f6"}
 https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MzMxNzE3Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTU1IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiZmI5MjVmYTEzZmM4MTdlNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNDQiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.e4KxrVwDN9LX8nI-dngtrYw11Gb69-dYi4Bda6YgBORcfyrO7XCt9mB3DpJIEthWXp3Pwy7-XhRxEIac8WAlXw==/live/c7eds/SonyHD/SA_Live_dash_enc/SonyHD.mpd
 
+#EXTINF:-1 tvg-chno="" tvg-id="Sensa" tvg-name="Sensa" tvg-logo="" group-title="Canales sensa",Sensa
+#EXTVLCOPT:http-referrer=https://player.sensa.com.ar
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=webtoken=1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"6d243ebd7a57bea4b4b052ae13f4c051":"5c1925879de873d43b7c25925902539b"}
+https://csc-arr-edge02.sensa.com.ar/live/eds/ESPN/live_dash_cld/ESPN.mpd
+

@@ -1490,15 +1490,6 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="MTV Rocks" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png" group-title="🎤 MUSICALES",MTV Rocks
 https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="XITE NUEVO LATINO" tvg-name="XITE NUEVO LATINO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE NUEVO LATINO
-https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="XITE REGGAE VIBES" tvg-name="XITE REGGAE VIBES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE REGGAE VIBES
-https://cors-proxy.cooks.fyi:443/https://amg01243-xite-amg01243c26-tcl-us-6510.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="XITE RAP GAME" tvg-name="XITE RAP GAME" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE RAP GAME
-https://cors-proxy.cooks.fyi:443/https://amg01243-xite-amg01243c8-tcl-us-6477.playouts.now.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-chno="" tvg-id="MUSIC TOP" tvg-name="MUSIC TOP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/Musictop_logo_2016.png" group-title="🎤 MUSICALES",MUSIC TOP
 http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8#t=0.1
 

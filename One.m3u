@@ -1527,9 +1527,6 @@ https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO ROCK" tvg-name="VEVO ROCK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO ROCK
 https://d2hdqrshyzxswl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-neu8sqvbxozkb/Vevo_Retro_Rock.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="VEVO RETRO ROCK" tvg-name="VEVO RETRO ROCK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO RETRO ROCK
-https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8
-
 
 #EXTINF:-1 tvg-chno="" tvg-id="RUNTIME 1" tvg-name="RUNTIME 1" tvg-logo="https://i.postimg.cc/xjk3pVXt/download-85.jpg" group-title="🎥 RUNTIME CINE",RUNTIME 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154&avod=1&coppa=0&is_lat=0

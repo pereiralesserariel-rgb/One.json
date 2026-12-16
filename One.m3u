@@ -1493,14 +1493,8 @@ https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="XITE NUEVO LATINO" tvg-name="XITE NUEVO LATINO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE NUEVO LATINO
 https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="XITE SIEMPRE LATINO" tvg-name="XITE SIEMPRE LATINO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE SIEMPRE LATINO
-https://d1xc25jm9e0l4b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xplkt8i7m24dc/XITE_Siempre_Latino.m3u8
-
 #EXTINF:-1 tvg-chno="" tvg-id="XITE REGGAE VIBES" tvg-name="XITE REGGAE VIBES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE REGGAE VIBES
 https://cors-proxy.cooks.fyi:443/https://amg01243-xite-amg01243c26-tcl-us-6510.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="XITE R&B FEELS" tvg-name="XITE R&B FEELS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE R&B FEELS
-https://cors-proxy.cooks.fyi:443/https://amg01243-xite-amg01243c13-tcl-us-6478.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="XITE RAP GAME" tvg-name="XITE RAP GAME" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE RAP GAME
 https://cors-proxy.cooks.fyi:443/https://amg01243-xite-amg01243c8-tcl-us-6477.playouts.now.amagi.tv/playlist.m3u8
@@ -1523,10 +1517,6 @@ https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO '90s & '00s" tvg-name="VEVO '90s & '00s" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO '90s & '00s
 https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1jatv2dap12i7/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="VEVO ROCK" tvg-name="VEVO ROCK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO ROCK
-https://d2hdqrshyzxswl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-neu8sqvbxozkb/Vevo_Retro_Rock.m3u8
-
 
 #EXTINF:-1 tvg-chno="" tvg-id="RUNTIME 1" tvg-name="RUNTIME 1" tvg-logo="https://i.postimg.cc/xjk3pVXt/download-85.jpg" group-title="🎥 RUNTIME CINE",RUNTIME 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154&avod=1&coppa=0&is_lat=0

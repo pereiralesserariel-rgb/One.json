@@ -1490,9 +1490,6 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="MTV Rocks" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png" group-title="🎤 MUSICALES",MTV Rocks
 https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="STINGRAY iCONCERTS" tvg-name="STINGRAY iCONCERTS" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e1/Stingray_iConcerts_RGB_Blue.png" group-title="🎤 MUSICALES",STINGRAY iCONCERTS
-https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-
 #EXTINF:-1 tvg-chno="" tvg-id="XITE NUEVO LATINO" tvg-name="XITE NUEVO LATINO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png" group-title="🎤 MUSICALES",XITE NUEVO LATINO
 https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
 
@@ -1520,9 +1517,6 @@ https://d1ktssaxrjabsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO POP ESPAÑOL" tvg-name="VEVO POP ESPAÑOL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO POP ESPAÑOL
 https://d3e0llp20n59j5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fs5u02h1uaofy/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="VEVO RETRO" tvg-name="VEVO RETRO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO RETRO
-https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO ´70s & ´80s" tvg-name="VEVO ´70s & ´80s" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO ´70s & ´80s
 https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jlzlygsoesvmj/Vevo70sand80s_GB.m3u8

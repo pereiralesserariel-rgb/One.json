@@ -1530,12 +1530,6 @@ https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO '90s & '00s" tvg-name="VEVO '90s & '00s" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO '90s & '00s
 https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1jatv2dap12i7/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="VEVO 2010s" tvg-name="VEVO 2010s" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO 2010s
-https://cors-proxy.cooks.fyi:443/https://d3j50s1rkjmwi9.cloudfront.net/Vevo_2010s.m3u8
-
-#EXTINF:-1 tvg-chno="" tvg-id="VEVO COUNTRY" tvg-name="VEVO COUNTRY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO COUNTRY
-https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/ts-us-e2-n1/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8
-
 #EXTINF:-1 tvg-chno="" tvg-id="VEVO ROCK" tvg-name="VEVO ROCK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png" group-title="🎤 MUSICALES",VEVO ROCK
 https://d2hdqrshyzxswl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-neu8sqvbxozkb/Vevo_Retro_Rock.m3u8
 

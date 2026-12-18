@@ -1533,9 +1533,3 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6119&avod=1&coppa=0&is_lat
 #EXTINF:-1 tvg-chno="" tvg-id="PELISES" tvg-name="PELISES" tvg-logo="https://i.postimg.cc/xjk3pVXt/download-85.jpg" group-title="🎥 RUNTIME CINE",PELISES
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2152&avod=1&coppa=0&is_lat=0
 
-#EXTINF:-1 tvg-chno="" tvg-id="CRIMEN" tvg-name="CRIMEN" tvg-logo="https://i.postimg.cc/xjk3pVXt/download-85.jpg" group-title="🎥 RUNTIME CINE",CRIMEN
-https://183.giatvcdn.com/ssh101/ssh101/paraguay2026/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="AVENGERS.DOOMSDAY.PELICULA" tvg-name="AVENGERS DOOMSDAY PELICULA" tvg-logo="" group-title="😎 AVENGERS DOOMSDAY PELICULA",AVENGERS DOOMSDAY PELICULA
-#KODIPROP:http-user-agent=Mozilla
-https://vod3.cf.dmcdn.net/sec2(NiTnbdE1hl_44q5pAthNPmbxcSfDwhhFStIfEI3gWpX9dvt7Py74GWQXRANjjx_cyXJkEA7WjxN6LYIPSyn1bfv97WqZQ9NRJ6Jbn_TqkpRSAC-AHGoTDKrbjx-bQpFx6E4MOfNjZNh7MXFD04lYf5mTKN-J6TMMS5UKzswqQWetGePBWxUDprGcY-yHrTrkrhBiReq1rWpVVTY9VKJERw)/video/fmp4/598564164/h264_aac_hd/2/manifest.m3u8
-

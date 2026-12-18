@@ -1542,3 +1542,12 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2152&avod=1&coppa=0&is_lat
 #KODIPROP:inputstream.adaptive.license_key={"33778b419e73dfa8cdc3195ff1bfc2c8":"1123d28a4b95862fadc1828957e48e93"}
 https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzY0MjY4Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTU1IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiNTMzNDYxM2M2NDI1ZGU2MSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0NCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.W-CqpjcQqFNTxV8r1bMAGrl7pevMMmf7kxkpum2e8sMZRA7j3V-iwHUoj_GnE66qeeit5fjvVzXMce9vLil-2A== /live/c6eds/Sextreme/SA_Live_dash_enc/Sextreme.mpd
 
+#EXTINF:-1 tvg-chno="" tvg-id="Playboy" tvg-name="Playboy" tvg-logo="" group-title="🔞 ADULTOS",Playboy
+#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://portal.app.flow.com.py
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"6a0ebedf9b843ecaa615eeee508e22ef":"25301d1dfcfff441973e67aac4eb0d72"}
+https://edge-live18-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzY0MjY4Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTU1IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1VuaXZlcnNvL1NBX0xpdmVfaGxzX2ZhaXJwbGF5LyIsInNlc3Npb25fY2RuX2lkIjoiNTMzNDYxM2M2NDI1ZGU2MSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0NCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.W-CqpjcQqFNTxV8r1bMAGrl7pevMMmf7kxkpum2e8sMZRA7j3V-iwHUoj_GnE66qeeit5fjvVzXMce9vLil-2A==/live/c6eds/Playboy/SA_Live_dash_enc/Playboy.mpd
+
